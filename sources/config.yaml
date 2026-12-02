@@ -1,0 +1,5 @@
+sources:
+  - ufo/Fis-Regular.ufo
+  - ufo/FisSoluk-Regular.ufo
+buildVariable: false
+buildOTF: false

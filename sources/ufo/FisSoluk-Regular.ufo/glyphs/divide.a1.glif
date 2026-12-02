@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide.a1" format="2">
+  <advance width="1024"/>
+  <outline>
+    <contour>
+      <point x="448" y="132" type="line"/>
+      <point x="576" y="132" type="line"/>
+      <point x="576" y="188" type="line"/>
+      <point x="448" y="188" type="line"/>
+    </contour>
+    <contour>
+      <point x="448" y="196" type="line"/>
+      <point x="512" y="196" type="line"/>
+      <point x="512" y="252" type="line"/>
+      <point x="448" y="252" type="line"/>
+    </contour>
+    <contour>
+      <point x="192" y="388" type="line"/>
+      <point x="576" y="388" type="line"/>
+      <point x="576" y="444" type="line"/>
+      <point x="192" y="444" type="line"/>
+    </contour>
+    <contour>
+      <point x="640" y="388" type="line"/>
+      <point x="832" y="388" type="line"/>
+      <point x="832" y="444" type="line"/>
+      <point x="640" y="444" type="line"/>
+    </contour>
+    <contour>
+      <point x="192" y="452" type="line"/>
+      <point x="576" y="452" type="line"/>
+      <point x="576" y="508" type="line"/>
+      <point x="192" y="508" type="line"/>
+    </contour>
+    <contour>
+      <point x="640" y="452" type="line"/>
+      <point x="832" y="452" type="line"/>
+      <point x="832" y="508" type="line"/>
+      <point x="640" y="508" type="line"/>
+    </contour>
+    <contour>
+      <point x="448" y="644" type="line"/>
+      <point x="576" y="644" type="line"/>
+      <point x="576" y="700" type="line"/>
+      <point x="448" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="448" y="708" type="line"/>
+      <point x="512" y="708" type="line"/>
+      <point x="512" y="764" type="line"/>
+      <point x="448" y="764" type="line"/>
+    </contour>
+  </outline>
+</glyph>

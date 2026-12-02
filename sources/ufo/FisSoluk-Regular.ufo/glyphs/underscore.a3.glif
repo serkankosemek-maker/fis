@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore.a3" format="2">
+  <advance width="1024"/>
+  <outline>
+    <contour>
+      <point x="128" y="-252" type="line"/>
+      <point x="192" y="-252" type="line"/>
+      <point x="192" y="-196" type="line"/>
+      <point x="128" y="-196" type="line"/>
+    </contour>
+    <contour>
+      <point x="320" y="-252" type="line"/>
+      <point x="576" y="-252" type="line"/>
+      <point x="576" y="-196" type="line"/>
+      <point x="320" y="-196" type="line"/>
+    </contour>
+    <contour>
+      <point x="640" y="-252" type="line"/>
+      <point x="832" y="-252" type="line"/>
+      <point x="832" y="-196" type="line"/>
+      <point x="640" y="-196" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="-188" type="line"/>
+      <point x="896" y="-188" type="line"/>
+      <point x="896" y="-132" type="line"/>
+      <point x="128" y="-132" type="line"/>
+    </contour>
+  </outline>
+</glyph>
